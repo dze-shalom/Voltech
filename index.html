@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VoltTech – Certified Electrical Specialists · Cameroon</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css"/>
+
+  <!-- Particles.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+  <!-- ═══ PARTICLES BACKGROUND ═══ -->
+  <div id="particles-js"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav id="nav">
+    <a class="logo-wrap" href="#">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect width="36" height="36" rx="6" fill="#0c1120" stroke="rgba(0,212,255,0.25)" stroke-width="1"/>
+        <path d="M20 4L10 19H17L16 32L26 17H19L20 4Z" fill="#00d4ff" stroke="#00d4ff" stroke-width=".5" stroke-linejoin="round"/>
+        <circle cx="8" cy="28" r="1.5" fill="rgba(0,212,255,0.4)"/>
+        <circle cx="28" cy="8" r="1.5" fill="rgba(0,212,255,0.4)"/>
+      </svg>
+      <div>
+        <div class="logo-text">VOLT<em>TECH</em></div>
+        <div class="logo-tag">Electrical Specialists</div>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Our Work</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-mob-wa"><a href="https://wa.me/237650218174?text=Hi%20VoltTech%2C%20I'd%20like%20to%20get%20a%20quote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button>
+      <a class="wa-nav-btn" href="https://wa.me/237650218174?text=Hi%20VoltTech%2C%20I'd%20like%20to%20get%20a%20quote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a>
+      <button class="nav-btn" data-scroll="contact">Get a Quote</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mob-backdrop" id="mobBackdrop"></div>
+
+  <!-- ═══════════════════════════════════════
+       HERO — split layout (text left, viz right)
+  ═══════════════════════════════════════ -->
+  <section class="hero">
+    <div class="grid-bg"></div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="hex-deco hex1"></div>
+    <div class="hex-deco hex2"></div>
+    <div class="hero-stripe"></div>
+
+    <!-- LEFT: text -->
+    <div class="hero-inner">
+      <div class="badge"><div class="bdot"></div> Certified Electrical Specialists · Cameroon</div>
+      <h1>Power.<br><span class="fill">Connect.</span><br><span class="acc">Protect.</span></h1>
+      <p class="hero-p">
+        From domestic wiring to commercial solar, surveillance systems, and Starlink —
+        certified, future-ready electrical installations across Cameroon.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-p" data-scroll="services">Explore Services</button>
+        <button class="btn-s" data-scroll="contact">Contact Us</button>
+      </div>
+      <div class="stats-row">
+        <div class="stat">
+          <div class="stat-n"><em class="hc" data-target="500">0</em>+</div>
+          <div class="stat-l">Projects Done</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n"><em class="hc" data-target="10">0</em>+</div>
+          <div class="stat-l">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n"><em>6</em></div>
+          <div class="stat-l">Core Services</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n"><em>100</em>%</div>
+          <div class="stat-l">Certified Work</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: animation stage -->
+    <div class="hero-viz">
+      <div class="anim-stage">
+
+        <!-- Panel 1: House Wiring → Power -->
+        <div class="anim-panel" id="panel-house">
+          <canvas id="canvas-house" style="width:100%;height:100%;display:block"></canvas>
+          <div class="anim-label">⚡ Power — Wiring &amp; Illumination</div>
+        </div>
+
+        <!-- Panel 2: Satellite Network → Protect -->
+        <div class="anim-panel" id="panel-sat">
+          <canvas id="canvas-sat" style="width:100%;height:100%;display:block"></canvas>
+          <div class="anim-label">◎ Protect — Satellite Network Coverage</div>
+        </div>
+
+        <!-- Panel 3: Services Hex Grid → All Services -->
+        <div class="anim-panel" id="panel-hex">
+          <canvas id="canvas-hex" style="width:100%;height:100%;display:block"></canvas>
+          <div class="anim-label">⬡ Our Services — Full Coverage</div>
+        </div>
+
+        <!-- Indicator dots -->
+        <div class="anim-dots">
+          <div class="anim-dot active" data-idx="0" title="Power"></div>
+          <div class="anim-dot"        data-idx="1" title="Connect"></div>
+          <div class="anim-dot"        data-idx="2" title="Protect"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="smouse"><div class="sdot"></div></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════ -->
+  <section id="services">
+    <div class="svc-header">
+      <div class="reveal">
+        <div class="s-tag">What We Do</div>
+        <div class="s-h">Our Services</div>
+      </div>
+      <p class="s-sub reveal reveal-right">
+        Comprehensive electrical and connectivity services for residential
+        and commercial clients across Cameroon.
+      </p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal d1" data-service="domestic">
+        <div class="svc-bar"></div><div class="svc-num">01</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="svc-title">Domestic Installation</div>
+        <p class="svc-desc">Full residential electrical installations — rewiring, consumer units, lighting circuits, and socket upgrades done safely and to code.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card reveal d2" data-service="commercial">
+        <div class="svc-bar"></div><div class="svc-num">02</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div class="svc-title">Commercial Installation</div>
+        <p class="svc-desc">Scalable infrastructure for offices, retail, and industrial premises — three-phase supply, distribution boards, and compliance certification.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card reveal d3" data-service="solar">
+        <div class="svc-bar"></div><div class="svc-num">03</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+        <div class="svc-title">Solar System Sizing &amp; Installation</div>
+        <p class="svc-desc">Custom solar PV systems for homes and businesses. Grid-tied and off-grid with full energy output analysis.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card reveal d2" data-service="cctv">
+        <div class="svc-bar"></div><div class="svc-num">04</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <div class="svc-title">Camera Installation</div>
+        <p class="svc-desc">CCTV and IP camera systems with professional cabling, NVR setup, remote viewing, and night vision coverage planning.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card reveal d3" data-service="maintenance">
+        <div class="svc-bar"></div><div class="svc-num">05</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <div class="svc-title">Electrical Maintenance</div>
+        <p class="svc-desc">Scheduled and emergency maintenance — fault finding, EICR reports, PAT testing, and thermal imaging inspections.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+      <div class="svc-card reveal d4" data-service="starlink">
+        <div class="svc-bar"></div><div class="svc-num">06</div>
+        <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+        <div class="svc-title">Starlink Network Installation</div>
+        <p class="svc-desc">Professional dish mounting, alignment, cable routing and full network setup for high-speed Starlink connectivity.</p>
+        <div class="svc-link">Learn more →</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       GALLERY
+  ═══════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="gal-header">
+      <div class="reveal">
+        <div class="s-tag">Portfolio</div>
+        <div class="s-h">Our Work</div>
+        <p class="s-sub" style="margin-top:.5rem">Real projects completed across Cameroon. Click any photo to view.</p>
+      </div>
+      <div class="gal-filters reveal reveal-right">
+        <button class="gf active" data-filter="all">All Work</button>
+        <button class="gf" data-filter="solar">Solar</button>
+        <button class="gf" data-filter="cctv">CCTV</button>
+        <button class="gf" data-filter="domestic">Domestic</button>
+        <button class="gf" data-filter="commercial">Commercial</button>
+        <button class="gf" data-filter="starlink">Starlink</button>
+        <button class="gf" data-filter="maintenance">Maintenance</button>
+      </div>
+    </div>
+
+    <div class="gal-grid" id="galGrid">
+      <div class="gal-item tall reveal d1" data-cat="solar" data-title="Rooftop Solar Installation" data-sub="Buea Residential · 5kW System">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><rect x="5" y="20" width="90" height="35" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="35" y1="20" x2="35" y2="55" stroke="currentColor"/><line x1="65" y1="20" x2="65" y2="55" stroke="currentColor"/><line x1="5" y1="37" x2="95" y2="37" stroke="currentColor"/><circle cx="50" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Solar</div><div class="gal-title">Rooftop Solar Installation</div><div class="gal-sub">Buea Residential · 5kW System</div></div>
+          <div class="gal-label"><div class="gal-label-text">Solar Installation</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d2" data-cat="cctv" data-title="CCTV System Setup" data-sub="Douala Commercial Building">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><path d="M20 25 L50 20 L50 40 L20 35 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="50" y="22" width="12" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="30" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="30" r="3" fill="none" stroke="currentColor"/><line x1="8" y1="30" x2="20" y2="30" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="30" r="2" fill="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">CCTV</div><div class="gal-title">CCTV System Setup</div><div class="gal-sub">Douala Commercial Building</div></div>
+          <div class="gal-label"><div class="gal-label-text">Camera Installation</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d3" data-cat="domestic" data-title="Consumer Unit Upgrade" data-sub="Yaoundé Residential">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><rect x="20" y="10" width="60" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="26" y="18" width="10" height="6" rx="1" fill="none" stroke="currentColor"/><rect x="40" y="18" width="10" height="6" rx="1" fill="none" stroke="currentColor"/><rect x="54" y="18" width="10" height="6" rx="1" fill="none" stroke="currentColor"/><line x1="26" y1="32" x2="74" y2="32" stroke="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Domestic</div><div class="gal-title">Consumer Unit Upgrade</div><div class="gal-sub">Yaoundé Residential</div></div>
+          <div class="gal-label"><div class="gal-label-text">Domestic Installation</div></div>
+        </div>
+      </div>
+      <div class="gal-item wide reveal d2" data-cat="solar" data-title="Off-Grid Solar Farm" data-sub="Bamenda Rural Community · 20kW">
+        <div class="gal-img" style="min-height:220px">
+          <div class="gal-scene"><svg viewBox="0 0 160 70"><rect x="5" y="25" width="35" height="25" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="45" y="25" width="35" height="25" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="85" y="25" width="35" height="25" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="125" y="25" width="30" height="25" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="80" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Solar</div><div class="gal-title">Off-Grid Solar Farm</div><div class="gal-sub">Bamenda Rural Community · 20kW</div></div>
+          <div class="gal-label"><div class="gal-label-text">Large-Scale Solar</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d1" data-cat="starlink" data-title="Starlink Dish Installation" data-sub="Limbe Coastal Property">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><ellipse cx="50" cy="28" rx="28" ry="18" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="46" x2="50" y2="55" stroke="currentColor" stroke-width="2"/><line x1="38" y1="55" x2="62" y2="55" stroke="currentColor" stroke-width="2"/><path d="M30 20 Q50 10 70 20" fill="none" stroke="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Starlink</div><div class="gal-title">Starlink Dish Installation</div><div class="gal-sub">Limbe Coastal Property</div></div>
+          <div class="gal-label"><div class="gal-label-text">Starlink Setup</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d3" data-cat="commercial" data-title="Office Building Wiring" data-sub="Douala Business District">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><rect x="15" y="10" width="70" height="45" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="15" y1="25" x2="85" y2="25" stroke="currentColor"/><line x1="15" y1="40" x2="85" y2="40" stroke="currentColor"/><line x1="42" y1="10" x2="42" y2="55" stroke="currentColor"/><line x1="62" y1="10" x2="62" y2="55" stroke="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Commercial</div><div class="gal-title">Office Building Wiring</div><div class="gal-sub">Douala Business District</div></div>
+          <div class="gal-label"><div class="gal-label-text">Commercial Installation</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d2" data-cat="maintenance" data-title="Thermal Inspection" data-sub="Yaoundé Industrial Site" data-video="true">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><path d="M30 50 C30 30 45 20 50 10 C55 20 70 30 70 50" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="50" cy="52" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="gal-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3" stroke-width="0"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Maintenance</div><div class="gal-title">Thermal Inspection</div><div class="gal-sub">Yaoundé Industrial Site</div></div>
+          <div class="gal-label"><div class="gal-label-text">▶ Watch Video</div></div>
+        </div>
+      </div>
+      <div class="gal-item tall reveal d4" data-cat="cctv" data-title="16-Camera NVR System" data-sub="Buea Shopping Centre">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 80 100"><rect x="5" y="5" width="32" height="22" rx="2" fill="none" stroke="currentColor"/><rect x="43" y="5" width="32" height="22" rx="2" fill="none" stroke="currentColor"/><rect x="5" y="35" width="32" height="22" rx="2" fill="none" stroke="currentColor"/><rect x="43" y="35" width="32" height="22" rx="2" fill="none" stroke="currentColor"/><rect x="5" y="65" width="32" height="22" rx="2" fill="none" stroke="currentColor"/><rect x="43" y="65" width="32" height="22" rx="2" fill="none" stroke="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">CCTV</div><div class="gal-title">16-Camera NVR System</div><div class="gal-sub">Buea Shopping Centre</div></div>
+          <div class="gal-label"><div class="gal-label-text">Security System</div></div>
+        </div>
+      </div>
+      <div class="gal-item reveal d3" data-cat="domestic" data-title="Full House Rewire" data-sub="Kribi Beachfront Villa">
+        <div class="gal-img">
+          <div class="gal-scene"><svg viewBox="0 0 100 60"><path d="M50 8 L85 32 L15 32 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="20" y="32" width="60" height="22" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="42" y="40" width="16" height="14" rx="1" fill="none" stroke="currentColor"/></svg></div>
+          <div class="gal-overlay"><div class="gal-cat-badge">Domestic</div><div class="gal-title">Full House Rewire</div><div class="gal-sub">Kribi Beachfront Villa</div></div>
+          <div class="gal-label"><div class="gal-label-text">Domestic Rewire</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="upload-hint reveal" style="margin-top:1.5rem">
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      <p><strong>Ready to add your real photos?</strong> Replace the placeholder cards above with your actual project images and videos. Drop your media files into the <code>assets/</code> folder and update the <code>src</code> attributes.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       METRICS
+  ═══════════════════════════════════════ -->
+  <section id="metrics">
+    <div class="met-grid">
+      <div class="met reveal d1"><div class="met-n"><em class="counter" data-target="500">0</em><em>+</em></div><div class="met-l">Projects Completed</div></div>
+      <div class="met reveal d2"><div class="met-n"><em class="counter" data-target="10">0</em><em>+</em></div><div class="met-l">Years of Experience</div></div>
+      <div class="met reveal d3"><div class="met-n"><em class="counter" data-target="200">0</em><em>+</em></div><div class="met-l">Happy Clients</div></div>
+      <div class="met reveal d4"><div class="met-n"><em class="counter" data-target="10">0</em><em>+</em></div><div class="met-l">Regions Served</div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       OUR STORY
+  ═══════════════════════════════════════ -->
+  <section id="story">
+    <div class="story-inner">
+
+      <!-- Left: narrative -->
+      <div class="reveal-left">
+        <div class="s-tag">Who We Are</div>
+        <h2 class="story-tag-line">Built from the same <span>blueprint.</span></h2>
+        <p class="story-body">
+          VoltTech didn't start in a boardroom. It started in a lecture hall at the University of Buea,
+          where three friends in the Faculty of Engineering and Technology quietly made a promise —
+          that when they graduated, they would build something that mattered for Cameroon.
+        </p>
+        <p class="story-body">
+          We studied together, pulled all-nighters together, and graduated together under the same faculty.
+          What we each specialised in turned out to be exactly what a full-service electrical company needs:
+          power systems, connectivity networks, and renewable energy. Three disciplines. One company. One vision.
+        </p>
+        <p class="story-body">
+          Today, VoltTech delivers certified electrical installations, solar systems, CCTV, and Starlink connectivity
+          to homes and businesses across every region of Cameroon. We don't cut corners — because we were trained
+          not to.
+        </p>
+        <div class="story-uni">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          University of Buea · Faculty of Engineering &amp; Technology
+        </div>
+      </div>
+
+      <!-- Right: milestone timeline -->
+      <div class="story-milestones reveal-right">
+        <div class="milestone">
+          <div class="ms-year">2018</div>
+          <div class="ms-dot"></div>
+          <div class="ms-content">
+            <div class="ms-title">Three Engineers, One Vision</div>
+            <div class="ms-desc">Three classmates at UB's Faculty of Engineering graduate with first-class degrees in Electrical &amp; Electronic Engineering — and immediately begin planning VoltTech together.</div>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="ms-year">2019</div>
+          <div class="ms-dot"></div>
+          <div class="ms-content">
+            <div class="ms-title">First Installation, Buea</div>
+            <div class="ms-desc">VoltTech completes its first commercial project — a full domestic rewire in Buea. Word spreads fast. Within three months, we have a waiting list.</div>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="ms-year">2021</div>
+          <div class="ms-dot"></div>
+          <div class="ms-content">
+            <div class="ms-title">Solar &amp; Connectivity Division Launched</div>
+            <div class="ms-desc">Expanding beyond wiring, we launch dedicated solar PV and Starlink installation services — meeting the growing demand for reliable, off-grid power across Cameroon.</div>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="ms-year">2024</div>
+          <div class="ms-dot"></div>
+          <div class="ms-content">
+            <div class="ms-title">500+ Projects Across All Regions</div>
+            <div class="ms-desc">From Kribi to Maroua, Douala to Bamenda — VoltTech has now delivered certified installations in every region of Cameroon, with a 100% client satisfaction record.</div>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="ms-year">Now</div>
+          <div class="ms-dot"></div>
+          <div class="ms-content">
+            <div class="ms-title">The Standard for Electrical Excellence</div>
+            <div class="ms-desc">Still founder-led, still engineer-run. VoltTech remains committed to certified, future-ready installations that Cameroonians can depend on for decades.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       MEET THE TEAM
+  ═══════════════════════════════════════ -->
+  <section id="team">
+    <div class="team-header reveal">
+      <div class="s-tag">The Founders</div>
+      <div class="s-h">Meet the Team</div>
+      <p class="s-sub">Three engineers. One university. One mission — to power Cameroon right.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- Founder 1: Power Systems -->
+      <div class="team-card reveal d1">
+        <div class="team-photo">
+          <div class="team-photo-inner">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div class="team-photo-hint">Photo coming soon</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Founder Name</div>
+          <div class="team-role">Co-Founder · Power Systems Lead</div>
+          <div class="team-bio">
+            Graduated top of class in Electrical &amp; Electronic Engineering with a specialisation in Power Systems at the University of Buea. Leads all HV/LV installation design, consumer unit commissioning, and distribution board compliance across VoltTech's residential and industrial projects. Over six years of hands-on site experience across Cameroon.
+          </div>
+          <div class="team-quals">
+            <span class="team-qual">BSc EEE · UB</span>
+            <span class="team-qual">Power Systems</span>
+            <span class="team-qual">HV/LV Design</span>
+            <span class="team-qual">EICR Certified</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Founder 2: Networks & Connectivity -->
+      <div class="team-card reveal d2">
+        <div class="team-photo">
+          <div class="team-photo-inner">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div class="team-photo-hint">Photo coming soon</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Founder Name</div>
+          <div class="team-role">Co-Founder · Networks &amp; Connectivity Lead</div>
+          <div class="team-bio">
+            Specialised in Telecommunications &amp; Network Engineering within the Faculty of Engineering at UB. Heads VoltTech's CCTV, IP camera, and Starlink installation division. Designed and commissioned network infrastructure for over 80 commercial sites across Cameroon, from coastal towns to remote highland communities.
+          </div>
+          <div class="team-quals">
+            <span class="team-qual">BSc EEE · UB</span>
+            <span class="team-qual">Telecom Networks</span>
+            <span class="team-qual">Starlink Certified</span>
+            <span class="team-qual">IP CCTV Design</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Founder 3: Solar & Renewables -->
+      <div class="team-card reveal d3">
+        <div class="team-photo">
+          <div class="team-photo-inner">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          </div>
+          <div class="team-photo-hint">Photo coming soon</div>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Founder Name</div>
+          <div class="team-role">Co-Founder · Solar &amp; Renewables Lead</div>
+          <div class="team-bio">
+            Focused on Renewable Energy Systems and Energy Efficiency during his degree at the University of Buea. Drives VoltTech's entire solar PV division — from site energy audits and system sizing through to grid-tied and off-grid installation. Has delivered sustainable power solutions to rural communities and commercial clients across ten regions.
+          </div>
+          <div class="team-quals">
+            <span class="team-qual">BSc EEE · UB</span>
+            <span class="team-qual">Solar PV Design</span>
+            <span class="team-qual">Off-Grid Systems</span>
+            <span class="team-qual">Energy Auditing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       PROCESS
+  ═══════════════════════════════════════ -->
+  <section id="process" style="background:var(--surface)">
+    <div class="reveal" style="margin-bottom:3.5rem">
+      <div class="s-tag">How It Works</div>
+      <div class="s-h">Our Process</div>
+    </div>
+    <div class="proc-grid">
+      <div class="proc-line"></div>
+      <div class="proc-step reveal d1"><div class="proc-dot">01</div><div class="proc-title">Free Consultation</div><p class="proc-desc">We discuss your needs, site conditions, and goals — no obligation, no pressure.</p></div>
+      <div class="proc-step reveal d2"><div class="proc-dot">02</div><div class="proc-title">Site Survey &amp; Quote</div><p class="proc-desc">A certified engineer visits, assesses the scope, and delivers a clear itemised quote.</p></div>
+      <div class="proc-step reveal d3"><div class="proc-dot">03</div><div class="proc-title">Installation</div><p class="proc-desc">Our team completes the work to the highest standard — on time, with minimal disruption.</p></div>
+      <div class="proc-step reveal d4"><div class="proc-dot">04</div><div class="proc-title">Testing &amp; Handover</div><p class="proc-desc">Full testing, certification, and documentation. We don't leave until everything is perfect.</p></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA BAND
+  ═══════════════════════════════════════ -->
+  <div class="cta-band reveal">
+    <div>
+      <h2>Ready to start your <span>project?</span></h2>
+      <p>Get a free, no-obligation quote within 24 hours. Serving clients in Buea and across all of Cameroon.</p>
+    </div>
+    <button class="btn-p" data-scroll="contact" style="padding:1rem 2.5rem;font-size:.82rem;white-space:nowrap">
+      Request a Free Quote
+    </button>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="reveal" style="margin-bottom:3rem">
+      <div class="s-tag">Get In Touch</div>
+      <div class="s-h">Contact Us</div>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <p class="s-sub" style="margin-bottom:2rem">
+          Have a project in mind? Reach out directly or fill in the form — we respond within a few hours.
+        </p>
+        <div class="c-item">
+          <div class="c-ico"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="c-label">Phone</div><div class="c-val"><a href="tel:+237650218174">+237 650 218 174</a></div></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="c-label">Email</div><div class="c-val"><a href="mailto:info@volttech.cm">info@volttech.cm</a></div></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="c-label">Based In</div><div class="c-val">Buea, South West Region</div></div>
+        </div>
+        <div class="cov-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          Serving all regions of Cameroon
+        </div>
+      </div>
+
+      <div class="form reveal-right" id="contactForm">
+        <div class="f-row">
+          <div class="f-field"><label for="f-name">Full Name</label><input id="f-name" type="text" placeholder="Jean Dupont" required/></div>
+          <div class="f-field"><label for="f-phone">Phone Number</label><input id="f-phone" type="tel" placeholder="+237 6XX XXX XXX"/></div>
+        </div>
+        <div class="f-field"><label for="f-email">Email Address</label><input id="f-email" type="email" placeholder="you@email.com"/></div>
+        <div class="f-field">
+          <label for="f-service">Service Required</label>
+          <select id="f-service">
+            <option value="" disabled selected>Select a service...</option>
+            <option>Domestic Installation</option>
+            <option>Commercial Installation</option>
+            <option>Solar System Sizing &amp; Installation</option>
+            <option>Camera Installation</option>
+            <option>Electrical Maintenance</option>
+            <option>Starlink Network Installation</option>
+          </select>
+        </div>
+        <div class="f-field"><label for="f-location">Your Location in Cameroon</label><input id="f-location" type="text" placeholder="e.g. Douala, Yaoundé, Bamenda..."/></div>
+        <div class="f-field"><label for="f-message">Project Details</label><textarea id="f-message" placeholder="Tell us about your project and any specific requirements..."></textarea></div>
+
+        <!-- Form feedback -->
+        <div class="form-feedback success" id="formSuccess">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          Message sent! We'll get back to you within 24 hours.
+        </div>
+        <div class="form-feedback error" id="formError">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          Something went wrong. Please try WhatsApp instead.
+        </div>
+
+        <div class="form-submit">
+          <button class="btn-p" id="formSubmitBtn" style="padding:.9rem 2rem">Send Message</button>
+          <a class="svc-modal-wa" href="https://wa.me/237650218174?text=Hi%20VoltTech%2C%20I%20have%20a%20project%20I'd%20like%20to%20discuss." target="_blank" rel="noopener" style="text-decoration:none">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+          <span class="sub-note">We reply within 24 hours</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="f-left">
+      <div class="f-lr">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="6" fill="#0c1120" stroke="rgba(0,212,255,0.25)" stroke-width="1"/>
+          <path d="M20 4L10 19H17L16 32L26 17H19L20 4Z" fill="#00d4ff" stroke-width=".5" stroke-linejoin="round"/>
+        </svg>
+        <div class="f-lt">VOLT<em>TECH</em></div>
+      </div>
+      <div class="f-tl">Certified Electrical Specialists · Buea, Cameroon</div>
+    </div>
+    <ul class="f-nav">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Our Work</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="f-right">
+      <p>© 2026 VoltTech. All rights reserved.</p>
+      <p style="margin-top:4px">Serving all regions of Cameroon</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       LIGHTBOX
+  ═══════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lb-inner">
+      <button class="lb-close" id="lbClose">✕</button>
+      <div class="lb-img" id="lbImg">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        <span style="font-size:.8rem;color:var(--muted)">Photo placeholder</span>
+      </div>
+      <div class="lb-caption">
+        <div class="lb-title" id="lbTitle"></div>
+        <div class="lb-sub"   id="lbSub"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+  ═══════════════════════════════════════ -->
+  <a class="wa-float" href="https://wa.me/237650218174?text=Hi%20VoltTech%2C%20I'd%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-float-tooltip">Chat with us</span>
+  </a>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE MODALS (one per service)
+  ═══════════════════════════════════════ -->
+  <div class="svc-modal-overlay" id="modal-overlay">
+    <div class="svc-modal" id="svc-modal">
+      <button class="svc-modal-close" id="modalClose">✕</button>
+      <div class="svc-modal-top">
+        <div class="svc-modal-ico" id="modalIcon"></div>
+        <div>
+          <div class="svc-modal-tag" id="modalTag"></div>
+          <div class="svc-modal-title" id="modalTitle"></div>
+        </div>
+      </div>
+      <div class="svc-modal-body">
+        <p class="svc-modal-desc" id="modalDesc"></p>
+        <div class="svc-modal-includes">
+          <h4>What's included</h4>
+          <div id="modalItems"></div>
+        </div>
+        <div class="svc-modal-actions">
+          <a class="svc-modal-wa" id="modalWa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Request This Service
+          </a>
+          <button class="svc-modal-quote" id="modalQuote">Get a Quote →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/particles-config.js"></script>
+  <script src="js/hero-animations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/interactions.js"></script>
+
+</body>
+</html>
